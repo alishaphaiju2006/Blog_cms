@@ -1,0 +1,273 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #A67B5B;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #543310;
+    color: #B6771D;
+    padding: 2rem 0;
+    text-align: center;
+    width: 100%;
+}
+
+.header-title {
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: auto;
+    padding: 15px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin: 0;
+    color: #B6771D;
+    margin-left: 100px;
+}
+
+.header-capy {
+    width: 90px;
+    height: auto;
+}
+
+/* ===== NAV ===== */
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    color: #AF8F6F;
+    margin: 0 20px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+header nav a:hover {
+    color: #F8F4E1;
+}
+
+/* ===== MAIN ===== */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.bear {
+    width: 140px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===== SEARCH ===== */
+.search-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+#search {
+    width: 350px;
+    padding: 12px 16px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.search-cap-outside {
+    width: 100px;
+}
+
+/* ===== POSTS GRID ===== */
+#posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.blog-post {
+    background: #AF8F6F;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-post a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #3E3232;         
+    text-decoration: underline overline;
+}
+
+.blog-post h2 {
+    text-align: center;
+    color: #543310;
+}
+
+.post-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 15px;
+}
+
+.text {
+    background-color: #F1E5D1;
+    padding: 20px;
+    border-radius: 7px;
+    flex-grow: 1;
+}
+
+.date {
+    font-size: 0.9rem;
+    color: #F8F4E1;
+    text-align: right;
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 40px 0;
+}
+
+.pagination a {
+    padding: 8px 14px;
+    background: #543310;
+    color: #F8F4E1;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.pagination a.active {
+    background: #F1E5D1;
+    color: #543310;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #543310;
+    color: white;
+    margin-top: 40px;
+}
+
+
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+    /* ===== GLOBAL ===== */
+    body {
+        overflow-x: hidden;
+        font-size: 16px;
+    }
+
+    main {
+        width: 100%;
+        padding: 15px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    /* ===== HEADER (FULL WIDTH FIX) ===== */
+    header {
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+        text-align: center;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    .header-title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .header-capy {
+        width: 55px;
+        height: auto;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* ===== SEARCH ===== */
+    .search-row {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        margin: 20px auto;
+    }
+
+    #search {
+        width: 70%;
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .search-cap-outside {
+        width: 40px;
+        height: auto;
+    }
+
+    /* ===== POSTS ===== */
+    #posts {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .blog-post h2 {
+        font-size: 20px;
+    }
+
+    .post-image {
+        height: 180px;
+    }
+
+    /* ===== PAGINATION ===== */
+    .pagination {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* ===== FOOTER (FULL WIDTH FIX) ===== */
+    footer {
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+        font-size: 14px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+}
